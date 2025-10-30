@@ -1,0 +1,14 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+vault = "2SBPDVA1GY2oW3BHkoht4V6ryBM7hAcejoeWdTm1RUea"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[toolchain]
+anchor_version = "0.31.0"
+solana_version = "2.1.0"
